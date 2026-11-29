@@ -7,36 +7,33 @@ BEGIN:VEVENT
 SUMMARY:Conférence : Femmes peintres en France au XVIIIe siècle
 DTSTART;TZID=Europe/Paris:20261123T193000
 DTEND;TZID=Europe/Paris:20261123T203000
-DTSTAMP:20261123T140437Z
+DTSTAMP:20261129T125850Z
 DESCRIPTION:Conférence à l’Institut Universitaire Saint-Pie X par Mari
  e-Laure TILLOY : « Femmes peintres en France au XVIIIe siècle. »
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cours de théologie de l’Église : Le néo-Magistère de Vatican
-  II
+SUMMARY:Cours de théologie de l’Église
 DTSTART;TZID=Europe/Paris:20261125T200000
 DTEND;TZID=Europe/Paris:20261125T210000
-DTSTAMP:20261123T140437Z
-DESCRIPTION:En salle des catéchismes\, cours de théologie de l’Église
-  par Monsieur l’abbé Jean-Michel GLEIZE : « Le néo-Magistère de Vati
- can II. »
+DTSTAMP:20261129T125850Z
+DESCRIPTION:En salle des catéchismes\, par Monsieur l’abbé Jean-Michel
+  GLEIZE : « Le néo-Magistère de Vatican II. »
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atelier couture
 DTSTART;TZID=Europe/Paris:20261128T150000
 DTEND;TZID=Europe/Paris:20261128T160000
-DTSTAMP:20261123T140437Z
-DESCRIPTION:En salle des catéchismes\, atelier couture.
+DTSTAMP:20261129T125850Z
+DESCRIPTION:En salle des catéchismes.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marché de Noël de la conférence Saint-Vincent de Paul
 DTSTART;TZID=Europe/Paris:20261129T084500
 DTEND;TZID=Europe/Paris:20261129T143000
-DTSTAMP:20261123T140437Z
-DESCRIPTION:Sur le parvis et en salle des catéchismes\, marché de Noël 
- pour récolter des fonds pour venir en aide aux plus démunis. Nombreux st
- ands (livres\, objets religieux\, santons\, maroquinerie\, enluminures\, p
- eintures marines\, bougies etc.). Déjeuner dans l’ambiance de Noël ser
- vi à 12h00 au sous-sol.
+DTSTAMP:20261129T125850Z
+DESCRIPTION:Sur le parvis et en salle des catéchismes. Récolte de fonds 
+ pour les plus démunis. Stands divers : livres\, objets religieux\, santon
+ s\, maroquinerie\, enluminures\, peintures marines\, bougies\, etc. Déjeu
+ ner servi à 12h00 au sous-sol.
 END:VEVENT
 END:VCALENDAR
