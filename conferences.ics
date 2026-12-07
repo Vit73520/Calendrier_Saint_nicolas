@@ -4,61 +4,44 @@ PRODID:-//Saint-Nicolas-du-Chardonnet//SNC - Conférences et Cours//FR
 X-WR-CALNAME:SNC - Conférences et Cours
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:Conférence : Saint Louis\, modèle des chefs d’État
-DTSTART;TZID=Europe/Paris:20261130T193000
-DTEND;TZID=Europe/Paris:20261130T203000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:Conférence à l’Institut Universitaire Saint-Pie X par le C
- olonel François-Régis LEGRIER.
+SUMMARY:Grande procession aux flambeaux
+DTSTART;TZID=Europe/Paris:20261208T191500
+DTEND;TZID=Europe/Paris:20261208T201500
+DTSTAMP:20261207T144432Z
+DESCRIPTION:En l’honneur de l’Immaculée Conception et renouvellement 
+ de la consécration de la paroisse au Cœur Immaculé de Marie. Suivi d'un
+  vin chaud et du tirage de la tombola sur le parvis.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cours de théologie : Le droit divin de l’Église
-DTSTART;TZID=Europe/Paris:20261202T200000
-DTEND;TZID=Europe/Paris:20261202T210000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:Cours par Monsieur l’abbé Jean-Michel GLEIZE en salle des c
- atéchismes.
+SUMMARY:Réunion du cercle Saint Louis : Conférence sur la musique
+DTSTART;TZID=Europe/Paris:20261209T200000
+DTEND;TZID=Europe/Paris:20261209T210000
+DTSTAMP:20261207T144432Z
+DESCRIPTION:Par le Père Léon-Marie\, capucin de Morgon. Écoute de musiq
+ ue et conseils pour choisir nos musiques. En salle des catéchismes.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Journée d’études sur le pontificat de Léon XIII
-DTSTART;TZID=Europe/Paris:20261205T090000
-DTEND;TZID=Europe/Paris:20261205T180000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:Journée d'études organisée par l’Institut Universitaire S
- aint-Pie X à Notre-Dame de Consolation.
+SUMMARY:Réunion des Jeunes Pro : Conférence « Qu’est-ce que le beau ?
+  »
+DTSTART;TZID=Europe/Paris:20261209T193000
+DTEND;TZID=Europe/Paris:20261209T203000
+DTSTAMP:20261207T144432Z
+DESCRIPTION:Par Monsieur l’abbé Jean-Michel Gleize. À Notre-Dame de Co
+ nsolation.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Présentation du livre « La décision » et dédicace
-DTSTART;TZID=Europe/Paris:20261205T150000
-DTEND;TZID=Europe/Paris:20261205T180000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:Présentation du livre sur la chronologie des sacres épiscopa
- ux\, rencontre avec l’auteur et dédicace au comptoir des Monastères\, 
- 33 rue Galande à Paris.
+SUMMARY:Consultations notariales gratuites
+DTSTART;TZID=Europe/Paris:20261211T183000
+DTEND;TZID=Europe/Paris:20261211T192000
+DTSTAMP:20261207T144432Z
+DESCRIPTION:En salle des catéchismes.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concert du chœur Cor Ardens
-DTSTART;TZID=Europe/Paris:20261205T200000
-DTEND;TZID=Europe/Paris:20261205T210000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:Entrée libre.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vente de livres\, revues et CD
-DTSTART;TZID=Europe/Paris:20261206T094500
-DTEND;TZID=Europe/Paris:20261206T123000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:En salle des catéchismes après les messes de 9h et 10h30. Pr
- édication à toutes les messes par les prêtres de l’Institut universit
- aire Saint-Pie X et quête à la sortie.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grande procession aux flambeaux de l’Immaculée Conception
-DTSTART;TZID=Europe/Paris:20261208T193000
-DTEND;TZID=Europe/Paris:20261208T210000
-DTSTAMP:20261130T145646Z
-DESCRIPTION:Après la messe de 18h30\, procession dans les rues de Paris\,
-  renouvellement de la consécration de la paroisse au Cœur Immaculé de M
- arie\, vin chaud et tirage de la tombola sur le parvis.
+SUMMARY:Conférence « Le recueillement »
+DTSTART;TZID=Europe/Paris:20261211T193000
+DTEND;TZID=Europe/Paris:20261211T203000
+DTSTAMP:20261207T144432Z
+DESCRIPTION:Par Monsieur l’abbé Philippe Toulza. En salle des catéchis
+ mes.
 END:VEVENT
 END:VCALENDAR
