@@ -4,46 +4,32 @@ PRODID:-//Saint-Nicolas-du-Chardonnet//SNC - Conférences et Cours//FR
 X-WR-CALNAME:SNC - Conférences et Cours
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:Grande procession aux flambeaux
-DTSTART;TZID=Europe/Paris:20261208T191500
-DTEND;TZID=Europe/Paris:20261208T201500
-DTSTAMP:20261213T185248Z
-DESCRIPTION:Procession aux flambeaux dans les rues de Paris en l’honneur
-  de l’Immaculée Conception et renouvellement de la consécration de la 
- paroisse au Cœur Immaculé de Marie. Vin chaud et tirage de la tombola su
- r le parvis à l'issue.
+SUMMARY:Conférence : L'argentine\, un nouveau chemin avec Javier Milei
+DTSTART;TZID=Europe/Paris:20261214T193000
+DTEND;TZID=Europe/Paris:20261214T203000
+DTSTAMP:20261214T202842Z
+DESCRIPTION:Conférence à l'Institut Universitaire Saint-Pie X par Monsie
+ ur Antoine de LACOSTE\, dans le cadre du cycle géopolitique.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cercle Saint Louis : Conférence sur la musique
-DTSTART;TZID=Europe/Paris:20261209T200000
-DTEND;TZID=Europe/Paris:20261209T210000
-DTSTAMP:20261213T185248Z
-DESCRIPTION:Réunion des étudiants en salle des catéchismes. Conférence
-  par le Père Léon-Marie\, capucin de Morgon. Écoute de musique et conse
- ils pour choisir nos musiques.
+SUMMARY:Réunion de la Conférence Saint-Vincent de Paul
+DTSTART;TZID=Europe/Paris:20261215T193000
+DTEND;TZID=Europe/Paris:20261215T203000
+DTSTAMP:20261214T202842Z
+DESCRIPTION:Réunion de la Conférence Saint-Vincent de Paul.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Réunion des Jeunes Pro : Conférence « Qu’est-ce que le beau ?
-  »
-DTSTART;TZID=Europe/Paris:20261209T193000
-DTEND;TZID=Europe/Paris:20261209T203000
-DTSTAMP:20261213T185248Z
-DESCRIPTION:A Notre-Dame de Consolation\, conférence par Monsieur l’abb
- é Jean-Michel GLEIZE.
+SUMMARY:Cours de théologie de l'Église : Une nouvelle Mariologie ?
+DTSTART;TZID=Europe/Paris:20261216T200000
+DTEND;TZID=Europe/Paris:20261216T210000
+DTSTAMP:20261214T202842Z
+DESCRIPTION:Cours par Monsieur l'abbé Jean-Michel GLEIZE.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Consultations notariales gratuites
-DTSTART;TZID=Europe/Paris:20261211T183000
-DTEND;TZID=Europe/Paris:20261211T192000
-DTSTAMP:20261213T185248Z
-DESCRIPTION:En salle des catéchismes.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Conférence : « Le recueillement »
-DTSTART;TZID=Europe/Paris:20261211T193000
-DTEND;TZID=Europe/Paris:20261211T203000
-DTSTAMP:20261213T185248Z
-DESCRIPTION:Par Monsieur l’abbé Philippe TOULZA\, en salle des catéchi
- smes.
+SUMMARY:Visite guidée de l'église
+DTSTART;TZID=Europe/Paris:20261220T153000
+DTEND;TZID=Europe/Paris:20261220T163000
+DTSTAMP:20261214T202842Z
+DESCRIPTION:Visite guidée de l'église Saint-Nicolas-du-Chardonnet.
 END:VEVENT
 END:VCALENDAR
