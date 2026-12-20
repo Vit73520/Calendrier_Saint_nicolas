@@ -4,32 +4,32 @@ PRODID:-//Saint-Nicolas-du-Chardonnet//SNC - Conférences et Cours//FR
 X-WR-CALNAME:SNC - Conférences et Cours
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:Conférence : L'argentine\, un nouveau chemin avec Javier Milei
+SUMMARY:Conférence : L’Argentine\, un nouveau chemin avec Javier Milei
 DTSTART;TZID=Europe/Paris:20261214T193000
 DTEND;TZID=Europe/Paris:20261214T203000
-DTSTAMP:20261214T202842Z
-DESCRIPTION:Conférence à l'Institut Universitaire Saint-Pie X par Monsie
- ur Antoine de LACOSTE\, dans le cadre du cycle géopolitique.
+DTSTAMP:20261220T095713Z
+DESCRIPTION:Conférence à l’Institut Universitaire Saint-Pie X par Mons
+ ieur Antoine de LACOSTE\, dans le cadre du cycle géopolitique.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Réunion de la Conférence Saint-Vincent de Paul
 DTSTART;TZID=Europe/Paris:20261215T193000
 DTEND;TZID=Europe/Paris:20261215T203000
-DTSTAMP:20261214T202842Z
+DTSTAMP:20261220T095713Z
 DESCRIPTION:Réunion de la Conférence Saint-Vincent de Paul.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cours de théologie de l'Église : Une nouvelle Mariologie ?
+SUMMARY:Cours de théologie de l’Église : Une nouvelle Mariologie ?
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T210000
-DTSTAMP:20261214T202842Z
-DESCRIPTION:Cours par Monsieur l'abbé Jean-Michel GLEIZE.
+DTSTAMP:20261220T095713Z
+DESCRIPTION:Cours de théologie par Monsieur l’abbé Jean-Michel GLEIZE.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Visite guidée de l'église
+SUMMARY:Visite guidée de l’église
 DTSTART;TZID=Europe/Paris:20261220T153000
 DTEND;TZID=Europe/Paris:20261220T163000
-DTSTAMP:20261214T202842Z
-DESCRIPTION:Visite guidée de l'église Saint-Nicolas-du-Chardonnet.
+DTSTAMP:20261220T095713Z
+DESCRIPTION:Visite guidée de l’église.
 END:VEVENT
 END:VCALENDAR
