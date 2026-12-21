@@ -4,32 +4,17 @@ PRODID:-//Saint-Nicolas-du-Chardonnet//SNC - Conférences et Cours//FR
 X-WR-CALNAME:SNC - Conférences et Cours
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:Conférence : L’Argentine\, un nouveau chemin avec Javier Milei
-DTSTART;TZID=Europe/Paris:20261214T193000
-DTEND;TZID=Europe/Paris:20261214T203000
-DTSTAMP:20261220T095713Z
-DESCRIPTION:Conférence à l’Institut Universitaire Saint-Pie X par Mons
- ieur Antoine de LACOSTE\, dans le cadre du cycle géopolitique.
+SUMMARY:Confessions
+DTSTART;TZID=Europe/Paris:20261224T203000
+DTEND;TZID=Europe/Paris:20261225T000000
+DTSTAMP:20261221T113326Z
+DESCRIPTION:Confessions le soir dans l'église
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Réunion de la Conférence Saint-Vincent de Paul
-DTSTART;TZID=Europe/Paris:20261215T193000
-DTEND;TZID=Europe/Paris:20261215T203000
-DTSTAMP:20261220T095713Z
-DESCRIPTION:Réunion de la Conférence Saint-Vincent de Paul.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cours de théologie de l’Église : Une nouvelle Mariologie ?
-DTSTART;TZID=Europe/Paris:20261216T200000
-DTEND;TZID=Europe/Paris:20261216T210000
-DTSTAMP:20261220T095713Z
-DESCRIPTION:Cours de théologie par Monsieur l’abbé Jean-Michel GLEIZE.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite guidée de l’église
-DTSTART;TZID=Europe/Paris:20261220T153000
-DTEND;TZID=Europe/Paris:20261220T163000
-DTSTAMP:20261220T095713Z
-DESCRIPTION:Visite guidée de l’église.
+SUMMARY:Concert spirituel d'orgue
+DTSTART;TZID=Europe/Paris:20261225T160000
+DTEND;TZID=Europe/Paris:20261225T170000
+DTSTAMP:20261221T113326Z
+DESCRIPTION:Par Mme Grall Menet
 END:VEVENT
 END:VCALENDAR
